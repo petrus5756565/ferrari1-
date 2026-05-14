@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../pasta de petrus icons"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "ferari"
+	}
+}

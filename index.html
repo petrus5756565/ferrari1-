@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferrari - Experience the Legend</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Ferrari</div>
+            <span class="navItems" onclick="navTo('s1')">
+                <img src="https://cdn-icons-png.flaticon.com/512/25/25694.png" alt="Home" width="30px">
+                <a class="navWords">Jogo</a>
+            </span>
+            <span class="navItems" onclick="navTo('s2')">
+                <img src="https://cdn-icons-png.flaticon.com/512/1995/1995467.png" alt="Carros" width="30px">
+                <a class="navWords">Carros</a>
+            </span>
+            <span class="navItems" onclick="navTo('s3')">
+                <img src="https://cdn-icons-png.flaticon.com/512/3128/3128316.png" alt="Vídeo" width="30px">
+                <a class="navWords">Vídeo</a>
+            </span>
+            <span class="navItems" onclick="navTo('s4')">
+                <img src="https://cdn-icons-png.flaticon.com/512/684/684839.png" alt="Contato" width="30px">
+                <a class="navWords">Contato</a>
+            </span>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Section 1: Home/Game -->
+        <section id="s1" class="section active">
+            <div class="hero">
+                <div class="hero-content">
+                    <h1>Experience de Ferrari</h1>
+                    <h2>A Lenda Italiana12 </h2>
+                    <p>Descubra a velocidade, o super luxo e a inovação que definem uma geração de superar varios outros carros</p>
+                    <button class="btn" onclick="navTo('s2')">Explorar Carros</button> 
+                
+                </div>
+                <div class="hero-image">
+                    <div class="car-silhouette">🏎️</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Cars -->
+        <section id="s2" class="section">
+            <h1>Nossa Frota</h1>
+            <div class="cars-grid">
+                <div class="car-card">
+                    <div class="car-icon">🏎️</div>
+                    <h3>Ferrari F8 Tributo</h3>
+                    <p><strong>Motor:</strong> V12 Twin-Turbo 3.9L</p>
+                    <p><strong>Potência:</strong> 710 CV</p>
+                    <p><strong>0-300 km/h:</strong> 2.9s</p>
+                    <p class="description">O ápice da performance e elegância italiana</p>
+                </div>
+
+                <div class="car-card">
+                    <div class="car-icon">🏁</div>
+                    <h3>Ferrari 298 GTB</h3>
+                    <p><strong>Motor:</strong> V6 Twin-Turbo Híbrido 3.0L</p>
+                    <p><strong>Potência:</strong> 818 CV</p>
+                    <p><strong>0-300 km/h:</strong> 2.9s</p>
+                    <p class="description">Tecnologia híbrida de nova geração</p>
+                </div>
+
+                <div class="car-card">
+                    <div class="car-icon">t</div>
+                    <h3>Ferrari SF90 Stradale</h3>
+                    <p><strong>Motor:</strong> V12 Twin-Turbo Híbrido 4.0L</p>
+                    <p><strong>Potência:</strong> 1.000 CV</p>
+                    <p><strong>0-300 km/h:</strong> 2.5s</p>
+                    <p class="description">A revolução elétrica de Ferrari</p>
+                </div>
+
+                <div class="car-card">
+                    <div class="car-icon">t</div>
+                    <h3>Ferrari Portofino M</h3>
+                    <p><strong>Motor:</strong> V8 Twin-Turbo 3.9L</p>
+                    <p><strong>Potência:</strong> 620 CV</p>
+                    <p><strong>0-300 km/h:</strong> 3.45s</p>
+                    <p class="description">Conversível de luxo e performance</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Video -->
+        <section id="s3" class="section">
+            <h1>Vídeos</h1>
+            <div class="video-container">
+                <div class="video-item">
+                    <h3>Ferrari F8 Tributo em Ação</h3>
+                    <iframe width="100%" height="400" src="https://www.youtube.com/embed/EZKV3zk5Ov0" 
+                            title="Ferrari F8 Tributo" frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen></iframe>
+                </div>
+
+                <div class="video-item">
+                    <h3>Ferrari 298 GTB - Novo Conceito</h3>
+                    <iframe width="100%" height="400" src=
+                            title="Ferrari 298 GTB" frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen></iframe>
+                </div>
+
+                <div class="video-item">
+                    <h3>Ferrari SF90 Stradale - Futuro</h3>
+                    <iframe width="100%" height="400" src=
+                            title="Ferrari SF90 Stradale" frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen></iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Contact -->
+        <section id="s4" class="section">
+            <h1>Entre em Contato</h1>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Ferrari Brasil</h3>
+                    <p><strong>Telefone:</strong> +55 (11) 3000-5000</p>
+                    <p><strong>Email:</strong> contato@ferrari4355.com.br</p>
+                    <p><strong>Endereço:</strong> Av. Paulista, 1008 - São Paulo, SP</p>
+                    <p><strong>Horário:</strong> Segunda a Sexta - 9h às 19h</p>
+                    <p><strong>Instagram:</strong> @ferraribrasil</p>
+
+                    <h3 style="margin-top: 30px;">Contatos da Loja!</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-btn">Facebook</a>
+                        <a href="#" class="social-btn">Instagram</a>
+                        <a href="#" class="social-btn">Twitter</a>
+                        
+                
+                    </div>
+                </div>
+
+                <form class="contact-form" onsubmit="handleSubmit(event)">
+                    <h3>Envie uma Mensagem para Ferrari Brasil que responde rapidamente</h3>
+                    <input type="text" placeholder="Seu Nome" required>
+                    <input type="email" placeholder="Seu Email" required>
+                    <textarea placeholder="Sua Mensagem" rows="5" required></textarea>
+                    <button type="submit" class="btn">Enviar mensagem.</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2007 Ferrari345 - Tutti i diritti riservati. | Experience the Prancing Horse</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
